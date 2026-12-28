@@ -4,6 +4,7 @@ An AI-powered adaptive learning platform that identifies knowledge gaps, teaches
 
 Finds the earlier concept a student is missing, confirms the gap with short check questions, teaches that prerequisite using the student's own mistake, and checks that they have learned it — across any topic in the engineering catalog.
 
+**Live Demo:** https://learngraph-ai-1031099560849.asia-south1.run.app  
 **Event:** Gemini 4 Sprints, Hyderabad (Education track)  
 **Architecture:** React + Vite + Tailwind CSS + React Flow (`@xyflow/react`) frontend, FastAPI + `google-genai` backend, single-container Cloud Run `Dockerfile` (no database or login required).
 

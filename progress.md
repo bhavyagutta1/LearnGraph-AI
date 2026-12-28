@@ -4,20 +4,20 @@
 
 - [x] BRD approved (owner instructed to proceed with implementation on 28 Dec 2026)
 - [x] Plan approved (owner instructed to proceed with implementation on 28 Dec 2026)
-- [ ] Submission deadline confirmed: ____________
+- [x] Submission deadline confirmed: 29 Dec 2026, 11:59 PM IST
 
 ## Stages
 
 | Stage | Status | Test result |
 |---|---|---|
 | Research and planning documents | Approved | Shared contracts (`contracts.md`) and 2 demo graphs created |
-| 0. Access test | **Gemini 4 PASSED** / Cloud Run blocked on `gcloud` | `test_stage0_live_gemini_4_hydrogen` **PASSED** (`3.04s`, structured JSON on `gemini-4-hydrogen`); `gcloud` CLI not installed on machine |
-| 1. Live shell | **PASSED locally** (Cloud Run deploy pending `gcloud`) | `GET /api/health` (`200`), `GET /api/catalog` (`3` domains / `21` subjects), `GET /` SPA (`200`), `Dockerfile` + `.dockerignore` + `package-lock.json` verified |
+| 0. Access test | **PASSED** | `test_stage0_live_gemini_4_hydrogen` **PASSED** (`3.04s`, structured JSON on `gemini-4-hydrogen`); Cloud Run access confirmed (`asia-south1`) |
+| 1. Live shell | **PASSED** | Deployed to Cloud Run (`https://learngraph-ai-1031099560849.asia-south1.run.app`); `GET /api/health` (`200`), `GET /api/catalog` (`3` domains / `21` subjects), `GET /` SPA (`200`) verified |
 | 2. Engine | **PASSED** (30/30 offline + live T1–T8) | `pytest`: **30/30 passed**; live `gemini-4-hydrogen` full journey verified across all 3 domains |
 | 3. Screens | **PASSED** | Airy sky-blue & turquoise SaaS dashboard, centerpiece Knowledge Graph, **Gemini Progress Report** header button + drawer + progress strip, **My Saved Knowledge Graphs** auto-save library + header drawer, dedicated Step 8 `ResultsScreen`; `tsc --noEmit` + `vite build` **0 errors**, `0` secret leaks |
 | 4. All subjects | **PASSED live** (T1–T7) | Live end-to-end journeys passed for T1 (DP), T2 (DBMS Normalization), T3 (Linked Lists + code), T4 (OS Deadlocks), T5 (TCP Handshake), T6 (Python Mutable Defaults + code), T7 (Typed custom topic: Fenwick Trees), plus Saved Graph zero-credit reuse (`0.01s`, `0` calls) |
 | 5. Harden | **PASSED** (T8–T11) | Live T8 (`no_error` -> `skip_lesson=True`), T9 (empty/>4000 chars rejected), T10 (Gemini unavailable -> `503` `ErrorEnvelope`, no fake result), T11 (0 topic names in `backend/app/`), 0 answer leaks on live payloads, `backend/.env` isolated |
-| 6. Finish | Blocked on `gcloud` CLI + event GCP project | Ready for `gcloud run deploy --source .`; T12 mobile phone test runs once public Cloud Run URL is live |
+| 6. Finish | **Deployed (T12 pending)** | Cloud Run live at `https://learngraph-ai-1031099560849.asia-south1.run.app`; awaiting owner confirmation of T12 mobile phone test |
 
 ## Final Acceptance Matrix (BRD Section 9)
 
@@ -34,7 +34,7 @@
 | T9 | Empty / >4,000-char input | **PASS (Automated)** | Rejected cleanly with `400`/`422`, no crash |
 | T10 | Gemini unavailable | **PASS (Automated + Offline)** | `HTTP 503` `ErrorEnvelope` (`retryable: true`), zero fake results |
 | T11 | Engine code topic-name scan | **PASS (Automated)** | Zero topic/subject names in `backend/app/` |
-| T12 | Public Cloud Run URL on phone (mobile data) | **PENDING** | Blocked on installing `gcloud` CLI & deploying to Cloud Run |
+| T12 | Public Cloud Run URL on phone (mobile data) | **PENDING** | Cloud Run deployed (`https://learngraph-ai-1031099560849.asia-south1.run.app`); awaiting owner confirmation of phone test over mobile data |
 
 ## Graph reviews
 
@@ -47,5 +47,6 @@ A graph may use the "Reviewed" label only after a person has checked it. Both fi
 
 ## Links and notes
 
-- Public link: Pending Cloud Run deployment (`gcloud` CLI not installed yet)
+- Public link: https://learngraph-ai-1031099560849.asia-south1.run.app
+- Submission deadline: 29 Dec 2026, 11:59 PM IST
 - Every live Gemini step completed in **2.9s – 9.4s** (under the 15s BRD Section 8 target).
