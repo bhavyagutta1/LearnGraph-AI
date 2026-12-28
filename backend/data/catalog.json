@@ -1,0 +1,270 @@
+[
+  {
+    "domain": "coding-dsa",
+    "domain_name": "Coding and DSA",
+    "subject_id": "programming-fundamentals",
+    "subject": "Programming Fundamentals",
+    "accepts_code": true,
+    "topics": [
+      "Variables and Data Types",
+      "Operators",
+      "Conditional Statements",
+      "Loops",
+      "Functions",
+      "Recursion",
+      "Object-Oriented Programming"
+    ]
+  },
+  {
+    "domain": "coding-dsa",
+    "domain_name": "Coding and DSA",
+    "subject_id": "data-structures",
+    "subject": "Data Structures",
+    "accepts_code": true,
+    "topics": [
+      "Arrays",
+      "Strings",
+      "Linked Lists",
+      "Stacks",
+      "Queues",
+      "Hashing",
+      "Trees",
+      "Binary Search Trees",
+      "Heaps",
+      "Graphs",
+      "Tries"
+    ]
+  },
+  {
+    "domain": "coding-dsa",
+    "domain_name": "Coding and DSA",
+    "subject_id": "algorithms",
+    "subject": "Algorithms",
+    "accepts_code": true,
+    "topics": [
+      "Searching",
+      "Sorting",
+      "Binary Search",
+      "Two Pointers",
+      "Sliding Window",
+      "Recursion and Backtracking",
+      "Greedy Algorithms",
+      "Dynamic Programming",
+      "Graph Algorithms",
+      "Shortest Path Algorithms",
+      "Disjoint Set Union"
+    ]
+  },
+  {
+    "domain": "coding-dsa",
+    "domain_name": "Coding and DSA",
+    "subject_id": "complexity-analysis",
+    "subject": "Complexity Analysis",
+    "accepts_code": true,
+    "topics": [
+      "Time Complexity",
+      "Space Complexity",
+      "Big-O Notation",
+      "Best/Average/Worst Cases"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "operating-systems",
+    "subject": "Operating Systems",
+    "accepts_code": false,
+    "topics": [
+      "Deadlocks",
+      "CPU Scheduling",
+      "Paging"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "database-management-systems",
+    "subject": "Database Management Systems",
+    "accepts_code": false,
+    "topics": [
+      "Normalization",
+      "Transactions",
+      "Indexing"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "computer-networks",
+    "subject": "Computer Networks",
+    "accepts_code": false,
+    "topics": [
+      "TCP Handshake",
+      "IP Addressing",
+      "Routing"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "object-oriented-programming",
+    "subject": "Object-Oriented Programming",
+    "accepts_code": false,
+    "topics": [
+      "Inheritance",
+      "Polymorphism",
+      "Encapsulation"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "software-engineering",
+    "subject": "Software Engineering",
+    "accepts_code": false,
+    "topics": [
+      "SDLC Models",
+      "Testing Levels",
+      "Coupling and Cohesion"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "theory-of-computation",
+    "subject": "Theory of Computation",
+    "accepts_code": false,
+    "topics": [
+      "Finite Automata",
+      "Regular Languages",
+      "Turing Machines"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "compiler-design",
+    "subject": "Compiler Design",
+    "accepts_code": false,
+    "topics": [
+      "Lexical Analysis",
+      "Parsing",
+      "Code Optimization"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "computer-organization-and-architecture",
+    "subject": "Computer Organization and Architecture",
+    "accepts_code": false,
+    "topics": [
+      "Pipelining",
+      "Cache Memory",
+      "Instruction Cycle"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "cloud-computing",
+    "subject": "Cloud Computing",
+    "accepts_code": false,
+    "topics": [
+      "Virtualization",
+      "Service Models"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "distributed-systems",
+    "subject": "Distributed Systems",
+    "accepts_code": false,
+    "topics": [
+      "Consensus",
+      "CAP Theorem"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "artificial-intelligence",
+    "subject": "Artificial Intelligence",
+    "accepts_code": false,
+    "topics": [
+      "Search Strategies",
+      "Knowledge Representation"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "machine-learning",
+    "subject": "Machine Learning",
+    "accepts_code": false,
+    "topics": [
+      "Overfitting",
+      "Gradient Descent"
+    ]
+  },
+  {
+    "domain": "engineering-core",
+    "domain_name": "Engineering Core Subjects",
+    "subject_id": "cybersecurity",
+    "subject": "Cybersecurity",
+    "accepts_code": false,
+    "topics": [
+      "Encryption",
+      "SQL Injection Prevention"
+    ]
+  },
+  {
+    "domain": "programming-languages",
+    "domain_name": "Programming Languages",
+    "subject_id": "java",
+    "subject": "Java",
+    "accepts_code": true,
+    "topics": [
+      "Inheritance",
+      "Exceptions",
+      "Collections"
+    ]
+  },
+  {
+    "domain": "programming-languages",
+    "domain_name": "Programming Languages",
+    "subject_id": "python",
+    "subject": "Python",
+    "accepts_code": true,
+    "topics": [
+      "Mutable Default Arguments",
+      "List Comprehensions",
+      "Decorators"
+    ]
+  },
+  {
+    "domain": "programming-languages",
+    "domain_name": "Programming Languages",
+    "subject_id": "cpp",
+    "subject": "C++",
+    "accepts_code": true,
+    "topics": [
+      "Pointers",
+      "References",
+      "Memory Management"
+    ]
+  },
+  {
+    "domain": "programming-languages",
+    "domain_name": "Programming Languages",
+    "subject_id": "javascript",
+    "subject": "JavaScript",
+    "accepts_code": true,
+    "topics": [
+      "Closures",
+      "Promises",
+      "Scope and Hoisting"
+    ]
+  }
+]

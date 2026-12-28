@@ -1,0 +1,132 @@
+{
+  "subject_id": "database-management-systems",
+  "topic": "Normalization",
+  "source": "ai-generated",
+  "target": "normalization",
+  "concepts": [
+    {
+      "id": "relational-keys",
+      "name": "Relational Keys",
+      "description": "Superkeys, candidate keys, and primary keys that uniquely identify each row in a table."
+    },
+    {
+      "id": "functional-dependencies",
+      "name": "Functional Dependencies",
+      "description": "A rule X -> Y stating that knowing the value of attribute set X uniquely determines Y."
+    },
+    {
+      "id": "first-normal-form",
+      "name": "First Normal Form (1NF)",
+      "description": "Every column holds atomic values with no repeating groups or nested lists."
+    },
+    {
+      "id": "partial-dependency",
+      "name": "Partial Dependency",
+      "description": "A non-prime attribute depends on only part of a composite candidate key."
+    },
+    {
+      "id": "second-normal-form",
+      "name": "Second Normal Form (2NF)",
+      "description": "A table in 1NF with no partial dependencies of non-prime attributes on any candidate key."
+    },
+    {
+      "id": "transitive-dependency",
+      "name": "Transitive Dependency",
+      "description": "A non-prime attribute depends on a candidate key indirectly through another non-prime attribute."
+    },
+    {
+      "id": "third-normal-form",
+      "name": "Third Normal Form (3NF)",
+      "description": "A table in 2NF with no transitive dependencies of non-prime attributes on candidate keys."
+    },
+    {
+      "id": "normalization",
+      "name": "DBMS Normalization",
+      "description": "Structuring relational tables to reduce redundancy and prevent insert, update, and delete anomalies."
+    }
+  ],
+  "links": [
+    {
+      "from": "relational-keys",
+      "to": "functional-dependencies",
+      "type": "requires"
+    },
+    {
+      "from": "functional-dependencies",
+      "to": "partial-dependency",
+      "type": "requires"
+    },
+    {
+      "from": "functional-dependencies",
+      "to": "transitive-dependency",
+      "type": "requires"
+    },
+    {
+      "from": "first-normal-form",
+      "to": "second-normal-form",
+      "type": "requires"
+    },
+    {
+      "from": "partial-dependency",
+      "to": "second-normal-form",
+      "type": "requires"
+    },
+    {
+      "from": "second-normal-form",
+      "to": "third-normal-form",
+      "type": "requires"
+    },
+    {
+      "from": "transitive-dependency",
+      "to": "third-normal-form",
+      "type": "requires"
+    },
+    {
+      "from": "third-normal-form",
+      "to": "normalization",
+      "type": "requires"
+    },
+    {
+      "from": "first-normal-form",
+      "to": "normalization",
+      "type": "part_of"
+    },
+    {
+      "from": "second-normal-form",
+      "to": "normalization",
+      "type": "part_of"
+    },
+    {
+      "from": "third-normal-form",
+      "to": "normalization",
+      "type": "part_of"
+    }
+  ],
+  "mistakes": [
+    {
+      "id": "confused-determinant-dependent",
+      "concept_id": "functional-dependencies",
+      "description": "Reverses the direction of X -> Y or assumes dependency works symmetrically."
+    },
+    {
+      "id": "missed-composite-key-partial",
+      "concept_id": "partial-dependency",
+      "description": "Checks only single-column keys and misses attributes depending on half of a composite key."
+    },
+    {
+      "id": "missed-transitive-chain",
+      "concept_id": "transitive-dependency",
+      "description": "Fails to spot A -> B -> C where B is a non-prime attribute."
+    },
+    {
+      "id": "non-atomic-values",
+      "concept_id": "first-normal-form",
+      "description": "Stores comma-separated lists in one column while claiming the table is normalized."
+    },
+    {
+      "id": "lossy-decomposition",
+      "concept_id": "normalization",
+      "description": "Splits a table without preserving a common key, losing the ability to join rows accurately."
+    }
+  ]
+}

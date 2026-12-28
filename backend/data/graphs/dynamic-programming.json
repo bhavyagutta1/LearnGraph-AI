@@ -1,0 +1,117 @@
+{
+  "subject_id": "algorithms",
+  "topic": "Dynamic Programming",
+  "source": "ai-generated",
+  "target": "dynamic-programming",
+  "concepts": [
+    {
+      "id": "functions-and-call-stack",
+      "name": "Functions and Call Stack",
+      "description": "How function calls push frames onto the stack and return values to callers."
+    },
+    {
+      "id": "recursion",
+      "name": "Recursion",
+      "description": "A function solving a problem by calling itself on smaller inputs until a base case stops it."
+    },
+    {
+      "id": "recurrence-relations",
+      "name": "Recurrence Relations",
+      "description": "Expressing the answer to a problem in terms of answers to smaller subproblems."
+    },
+    {
+      "id": "overlapping-subproblems",
+      "name": "Overlapping Subproblems",
+      "description": "The same smaller subproblem is solved repeatedly across recursive branches."
+    },
+    {
+      "id": "optimal-substructure",
+      "name": "Optimal Substructure",
+      "description": "An optimal solution to the whole problem can be built from optimal solutions to its subproblems."
+    },
+    {
+      "id": "memoization",
+      "name": "Memoization (Top-Down)",
+      "description": "Caching recursive subproblem results in a table so each state is computed once."
+    },
+    {
+      "id": "tabulation",
+      "name": "Tabulation (Bottom-Up)",
+      "description": "Filling a DP table iteratively from base cases up to the target state."
+    },
+    {
+      "id": "dynamic-programming",
+      "name": "Dynamic Programming",
+      "description": "Solving complex problems efficiently by combining optimal substructure with stored subproblem results."
+    }
+  ],
+  "links": [
+    {
+      "from": "functions-and-call-stack",
+      "to": "recursion",
+      "type": "requires"
+    },
+    {
+      "from": "recursion",
+      "to": "recurrence-relations",
+      "type": "requires"
+    },
+    {
+      "from": "recursion",
+      "to": "overlapping-subproblems",
+      "type": "requires"
+    },
+    {
+      "from": "recurrence-relations",
+      "to": "optimal-substructure",
+      "type": "requires"
+    },
+    {
+      "from": "overlapping-subproblems",
+      "to": "dynamic-programming",
+      "type": "requires"
+    },
+    {
+      "from": "optimal-substructure",
+      "to": "dynamic-programming",
+      "type": "requires"
+    },
+    {
+      "from": "memoization",
+      "to": "dynamic-programming",
+      "type": "part_of"
+    },
+    {
+      "from": "tabulation",
+      "to": "dynamic-programming",
+      "type": "part_of"
+    }
+  ],
+  "mistakes": [
+    {
+      "id": "missing-base-case",
+      "concept_id": "recursion",
+      "description": "Does not define when the recursive calls stop, causing infinite recursion or wrong values."
+    },
+    {
+      "id": "wrong-state-transition",
+      "concept_id": "recurrence-relations",
+      "description": "Writes a transition formula that skips valid choices or double-counts subproblems."
+    },
+    {
+      "id": "recomputing-subproblems",
+      "concept_id": "overlapping-subproblems",
+      "description": "Uses plain exponential recursion without noticing repeated subproblem calls."
+    },
+    {
+      "id": "greedy-assumed-optimal",
+      "concept_id": "optimal-substructure",
+      "description": "Picks a locally best choice without proving it leads to a globally optimal solution."
+    },
+    {
+      "id": "wrong-table-order",
+      "concept_id": "tabulation",
+      "description": "Iterates over the DP table before prerequisite states have been computed."
+    }
+  ]
+}
