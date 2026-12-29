@@ -3,6 +3,9 @@
 An AI-powered adaptive learning platform that identifies knowledge gaps, teaches missing prerequisites, and tracks student progress using Gemini 4 (`gemini-4-hydrogen`).
 
 Finds the earlier concept a student is missing, confirms the gap with short check questions, teaches that prerequisite using the student's own mistake, and checks that they have learned it — across any topic in the engineering catalog.
+## 🚀 Live Demo
+[INCASE CLOUDRUN CREDITS ARE EXHAUSTED]
+**Try it here: https://learngraph-ai-la5t.onrender.com** (no login needed)
 
 **Live Demo:** https://learngraph-ai-1031099560849.asia-south1.run.app  
 **Event:** Gemini 4 Sprints, Hyderabad (Education track)  
