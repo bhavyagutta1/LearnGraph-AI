@@ -4,10 +4,17 @@ An AI-powered adaptive learning platform that identifies knowledge gaps, teaches
 
 Finds the earlier concept a student is missing, confirms the gap with short check questions, teaches that prerequisite using the student's own mistake, and checks that they have learned it — across any topic in the engineering catalog.
 ## 🚀 Live Demo
-[INCASE CLOUDRUN CREDITS ARE EXHAUSTED]
 **Try it here: https://learngraph-ai-la5t.onrender.com** (no login needed)
 
-**Live Demo:** https://learngraph-ai-1031099560849.asia-south1.run.app  
+The first visit can take a minute or more, because the free server sleeps when nobody is using it.
+
+## Demo videos
+
+[![Watch the LearnGraph AI demo](https://img.youtube.com/vi/gFeZ4df9ukY/hqdefault.jpg)](https://youtu.be/gFeZ4df9ukY)
+
+- **Demo video (2:30):** https://youtu.be/gFeZ4df9ukY
+- **Live app recording:** https://youtu.be/j4m2SU1S248
+
 **Event:** Gemini 4 Sprints, Hyderabad (Education track)  
 **Architecture:** React + Vite + Tailwind CSS + React Flow (`@xyflow/react`) frontend, FastAPI + `google-genai` backend, single-container Cloud Run `Dockerfile` (no database or login required).
 

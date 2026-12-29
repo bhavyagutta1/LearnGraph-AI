@@ -47,6 +47,7 @@ A graph may use the "Reviewed" label only after a person has checked it. Both fi
 
 ## Links and notes
 
-- Public link: https://learngraph-ai-1031099560849.asia-south1.run.app
+- Public link: https://learngraph-ai-la5t.onrender.com
+- 29 December 2026: Cloud Run stopped after the event billing account was closed. The app now runs on Render.
 - Submission deadline: 29 Dec 2026, 11:59 PM IST
 - Every live Gemini step completed in **2.9s – 9.4s** (under the 15s BRD Section 8 target).
